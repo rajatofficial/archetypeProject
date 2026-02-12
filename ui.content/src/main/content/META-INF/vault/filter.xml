@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/myform" mode="merge"/>
+    <filter root="/content/myform" mode="merge"/>
+    <filter root="/content/dam/myform" mode="merge">
+        <exclude pattern="/content/dam/myform(/.*)?"/>
+        <include pattern="/content/dam/myform/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/myform/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/myform" mode="merge"/>
+    <filter root="/content/dam/formsanddocuments-themes/myform" mode="merge"/>
+    <filter root="/content/dam/formsanddocuments-fdm/myform" mode="merge"/>
+    <filter root="/content/dam/myform/sample_logo.png" mode="merge"/>
+    <filter root="/content/dam/myform/sample_terms.png" mode="merge"/>
+    <filter root="/content/dam/myform/wknd_logo.png" mode="merge"/>
+</workspaceFilter>

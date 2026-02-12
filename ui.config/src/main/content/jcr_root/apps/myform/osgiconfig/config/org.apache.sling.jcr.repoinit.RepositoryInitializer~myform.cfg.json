@@ -1,0 +1,7 @@
+{
+    "scripts": [
+        "create path (sling:OrderedFolder) /content/dam/myform",
+        "create path (nt:unstructured) /content/dam/myform/jcr:content",
+        "set properties on /content/dam/myform/jcr:content\n  set cq:conf{String} to /conf/myform\n  set jcr:title{String} to \"My Form\"\nend"
+    ]
+}
